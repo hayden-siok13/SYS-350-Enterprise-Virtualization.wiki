@@ -1,9 +1,9 @@
-## Overview
+# Overview
 The purpose of this milestone is to
 
 
 
-### Deliverables
+## Deliverables
 1. Screenshot showing successful login to my ESXi host:
 
 2. Screenshot showing my two datastores, where the second one has a directory of two iso files:
@@ -15,5 +15,22 @@ The purpose of this milestone is to
 
 
 
-### Notes
-- 
+## Notes
+
+### Lab Procedure
+- To start off this process we downloaded a VMWare ESXi installer onto a USB. From there we put the USB into our SuperMicro server to download and install the VMWare ESXi. 
+- From there we opened a web browser and entered the IP address of our IPMI for our SuperMicro Server. This opened a landing page for our SuperMicro. The page looks like this: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+- thin provision your vms -this is a note to myself
