@@ -28,7 +28,18 @@ The purpose of this milestone is to
 
 
 
+### These screenshots below are not in the correct order or place on this page(note to self)
 
+
+<img width="807" height="610" alt="Screenshot 2025-09-03 101440" src="https://github.com/user-attachments/assets/36b45856-97a0-4bf7-a0c6-9fab836e3d29" />
+
+<img width="850" height="644" alt="Screenshot 2025-09-03 102735" src="https://github.com/user-attachments/assets/7fefadad-cad0-4c7f-99c9-f2cbfb5f0f33" />
+
+<img width="845" height="629" alt="Screenshot 2025-09-03 102803" src="https://github.com/user-attachments/assets/13a966ee-e567-417f-8705-d4509a9bc6eb" />
+
+<img width="824" height="613" alt="Screenshot 2025-09-03 103134" src="https://github.com/user-attachments/assets/aa1d5dd0-b865-4a8b-afd4-4a4f861420dc" />
+
+<img width="830" height="634" alt="Screenshot 2025-09-03 103350" src="https://github.com/user-attachments/assets/e1e4c64a-6339-47a7-91b2-620bd847c777" />
 
 
 
