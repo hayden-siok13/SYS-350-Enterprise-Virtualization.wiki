@@ -58,3 +58,13 @@ The purpose of this milestone is to
 
 
 - thin provision your vms -this is a note to myself
+
+
+
+# Screenshots
+
+
+
+
+<img width="1100" height="769" alt="Screenshot 2025-09-10 103837" src="https://github.com/user-attachments/assets/276ab585-46ad-41c9-8ee5-400c51d78ea5" />
+<img width="937" height="591" alt="image" src="https://github.com/user-attachments/assets/8732f1f7-9375-475e-a5c1-26f153fee19f" />
