@@ -49,7 +49,8 @@ The purpose of this milestone is to
 
 - Once the network has been configured we can move on to working in VMWare and setting up our VMs and firewall. This can be done by going to the IPv4 address that the SuperMicro was set to. 
 
-
+### Issues I Ran Into
+- An issue I had run into came when altering the vSwitches. For this lab we are asked to create a new vSwitch and get rid of the Uplink for that newly created vSwitch. The problem I created was missing the step to create a new vSwitch before I got rid of the Uplink. Meaning I got rid of the Uplink for the already existing vSwitch0. This pre existing vSwitch is what is allowing me to connect to the ESXi host IP address. Deleting this Uplink removes the ability for the IP address to connect to the internet. Thus crashing the ESXi host that I am currently on, as it no longer has access to the internet. With no connection to the internet I could no longer change or edit any of the ESXI host configurations as the page would not load. To fix this issue I had to go back to my SuperMicro's console, and going to Network Restore Options. In Network Restore Options selecting and going through with Restore Network Settings will restore the network settings to default. After doing this I had to go through and reconfigure the IPv4 address, Gateway, and DNS. After doing this I was then able to access my ESXi host through the internet again, with the Uplink being back on vSwitch0. 
 
 
 
