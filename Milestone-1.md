@@ -12,6 +12,8 @@ The purpose of this milestone is to
 <img width="623" height="384.5" alt="Screenshot 2025-09-09 175727" src="https://github.com/user-attachments/assets/6dc1eb1d-aac0-45f5-a33d-42b8917a01e1" />
 
 3. Screenshot showing my virtual switch and associated port group:
+<img width="513.5" height="244.5" alt="image" src="https://github.com/user-attachments/assets/e26fc4e9-159c-4b55-980e-55f045f9c4f2" />
+
 
 4. Screenshot from my mgmt1 box showing my 10.0.17.0/24 address as well as my successful ping to an internet host:
 
@@ -68,3 +70,8 @@ The purpose of this milestone is to
 
 <img width="1100" height="769" alt="Screenshot 2025-09-10 103837" src="https://github.com/user-attachments/assets/276ab585-46ad-41c9-8ee5-400c51d78ea5" />
 <img width="937" height="591" alt="image" src="https://github.com/user-attachments/assets/8732f1f7-9375-475e-a5c1-26f153fee19f" />
+<img width="937" height="593" alt="image" src="https://github.com/user-attachments/assets/4d8a9822-92cd-4f50-94a7-8ef3fe163285" />
+<img width="937" height="594" alt="image" src="https://github.com/user-attachments/assets/bfde251b-9d64-480b-a4df-eac2e8b85c18" />
+<img width="939" height="594" alt="image" src="https://github.com/user-attachments/assets/bd071a3a-ce4f-4fc7-93b5-a2d15a873d7c" />
+<img width="797" height="620" alt="image" src="https://github.com/user-attachments/assets/f9befb21-c1eb-4203-9236-9678b490ea34" />
+<img width="936" height="592" alt="image" src="https://github.com/user-attachments/assets/7bf7f42c-36ba-460f-9dd2-8a218e8c29a7" />
