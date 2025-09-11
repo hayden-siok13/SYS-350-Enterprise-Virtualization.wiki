@@ -16,6 +16,7 @@ The purpose of this milestone is to
 
 
 4. Screenshot from my mgmt1 box showing my 10.0.17.0/24 address as well as my successful ping to an internet host:
+<img width="623" height="384.5" alt="image" src="https://github.com/user-attachments/assets/c2b25c13-3a33-45f4-a395-cb944a53f698" />
 
 
 
@@ -59,7 +60,7 @@ The purpose of this milestone is to
 
 
 
-- thin provision your vms -this is a note to myself
+
 
 
 
