@@ -1,5 +1,5 @@
 # Overview
-The purpose of this milestone is to
+The purpose of this milestone is to install ESXi 8x on our provided MicroServer. On this server we are then to deploy basic services such as networking, firewall, and a management virtual machine. For this milestone we are using the VMWare ESXi host client. 
 
 
 
