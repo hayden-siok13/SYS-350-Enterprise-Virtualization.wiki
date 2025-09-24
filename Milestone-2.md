@@ -14,7 +14,7 @@ The objectives of this milestone are to set up a windows 10 VM that will be sysp
 
 ## Lab Procedure
 
-###Creating the VM
+### Creating the VM
 
 - To start of this milestone, we went to our ESXi Host Client and added to ISOs to our datastore2. The ISOs that were added to the datastore were WinServer 19 (server eval) and VCSA. These were installed by going to Storage selecting the desired datastore, in this case datastore2. In data store2 chose ISOs then proceed to select Upload. This will open File Explorer where the desired ISOs can be selected and uploaded. These ISOs were found using this file path: X:\ISOs\F25\SYS350. 
 - After the ISOs were installed the next step was to set up an ADDS Server. To set this up we needed to create a new windows VM to install the WinServer 19 on. The process for creating this will be shown through the following screenshots:
@@ -75,7 +75,7 @@ The following commands are PowerShell commands that I used to change my windows 
    # Verify configuration
    w32tm /query /status
    w32tm /query /peers
-
+   ```
 
 # Screenshots
 
