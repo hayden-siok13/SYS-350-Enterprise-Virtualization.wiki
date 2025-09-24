@@ -9,7 +9,10 @@ The objectives of this milestone are to set up a windows 10 VM that will be sysp
 <img width="811" height="642" alt="image" src="https://github.com/user-attachments/assets/dee8572f-bd1b-433d-bd90-bb35b4e406ab" />
 <img width="839" height="567" alt="image" src="https://github.com/user-attachments/assets/8bbc6cc7-9990-4058-bcc1-c6c5d2a087fa" />
 
-3. 
+3. Provide a screenshot showing your named domain administrator login
+<img width="508" height="242" alt="image" src="https://github.com/user-attachments/assets/68d2f413-b353-4177-a75e-ee064f6acc44" />
+<img width="614" height="421" alt="image" src="https://github.com/user-attachments/assets/150dabd1-3261-4ff5-844a-4273ac95f5a9" />
+<img width="796" height="433" alt="image" src="https://github.com/user-attachments/assets/b3f60a2b-f7f5-40f5-a412-8038f2d7a82e" />
 
 
 ## Lab Procedure
