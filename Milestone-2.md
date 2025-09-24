@@ -29,6 +29,8 @@ The objectives of this milestone are to
 ### Sysprep Configurations
 
 - After the VM is created launch a console for the VM as the Sysprep steps will happen on the VM itself. When the VM first launches it will ask for an Admin password to be set. DO NOT and I repeat DO NOT set an Admin password. As this system is being prepared for deployment through sysprep we do not want all of the deployed systems to already have an admin password. To skip this admin password process press ctrl+shift+f3. This is being skipped to have a clean Base snapshot, while still being able to configure some settings and syspreping the system. Doing this will bring up a OOBEsysprep pop-up, this can be ignored for now. 
+- Now open PowerShell and run the sconfig command. There are multiple tasks that need to be completed through sconfig. The first of which is to go to updates and downlaod and install updates until there are no more to install. This will require searching for all updates, applying all updates, and continuously restarting the machine until the message no available updates comes up when trying to update again. Once there are no more updates, in sconfig set updates to manual. The last thing to do in sconfig is to set the time to Eastern Standard Time. 
+- 
 
 
 
@@ -36,5 +38,17 @@ The objectives of this milestone are to
 # Screenshots
 
 <img width="671" height="674" alt="image" src="https://github.com/user-attachments/assets/f026ae7e-2fd3-4b5e-8940-59270bec7456" />
+
+<img width="937" height="586" alt="image" src="https://github.com/user-attachments/assets/1431d347-fd01-4142-8be0-6e5533ec98ad" />
+
+<img width="950" height="579" alt="image" src="https://github.com/user-attachments/assets/664d7216-1d5a-4aa0-aa75-34234216a027" />
+
+<img width="941" height="580" alt="image" src="https://github.com/user-attachments/assets/467b36d4-1793-491c-a7f9-1e04a49a8589" />
+
+<img width="943" height="580" alt="image" src="https://github.com/user-attachments/assets/990aca64-0e3a-4070-87b8-433f59ebb4cd" />
+
+<img width="939" height="583" alt="image" src="https://github.com/user-attachments/assets/4dcebe30-1627-4b37-9c21-f650417063ad" />
+
+<img width="943" height="573" alt="image" src="https://github.com/user-attachments/assets/ef82c8dc-dc2b-44a8-8f97-ba6f5320d1a3" />
 
 
