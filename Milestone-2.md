@@ -5,7 +5,11 @@ The objectives of this milestone are to
 1. SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  With session showing the logged in user, their primary ad groups, and the A records for the primary zone
 <img width="655" height="371" alt="image" src="https://github.com/user-attachments/assets/d8f5cfc8-9ff9-47b5-bc8e-f0061f262378" />
 
-2. 
+2. Current vCenter summary including version
+<img width="811" height="642" alt="image" src="https://github.com/user-attachments/assets/dee8572f-bd1b-433d-bd90-bb35b4e406ab" />
+<img width="839" height="567" alt="image" src="https://github.com/user-attachments/assets/8bbc6cc7-9990-4058-bcc1-c6c5d2a087fa" />
+
+3. 
 
 ## Notes
 
