@@ -31,7 +31,29 @@ The objectives of this milestone are to
 - After the VM is created launch a console for the VM as the Sysprep steps will happen on the VM itself. When the VM first launches it will ask for an Admin password to be set. DO NOT and I repeat DO NOT set an Admin password. As this system is being prepared for deployment through sysprep we do not want all of the deployed systems to already have an admin password. To skip this admin password process press ctrl+shift+f3. This is being skipped to have a clean Base snapshot, while still being able to configure some settings and syspreping the system. Doing this will bring up a OOBEsysprep pop-up, this can be ignored for now. 
 - Now open PowerShell and run the sconfig command. There are multiple tasks that need to be completed through sconfig. The first of which is to go to updates and downlaod and install updates until there are no more to install. This will require searching for all updates, applying all updates, and continuously restarting the machine until the message no available updates comes up when trying to update again. Once there are no more updates, in sconfig set updates to manual. The last thing to do in sconfig is to set the time to Eastern Standard Time. 
 - Once those steps have been completed go back to the ESXi web interface and install VMWare Tools. This is done by going to Action -> GuestOS -> Install VMWare Tools. This will mount the CD/ROM for the windows server. Now go back into the console. In power shell run setup64. Use the default options and restart the vm. 
-- For the final steps in this process SSH needs to be installed, a deployer account needs to be created, and finally doing the actual Sysprep of the system. These steps can be completed with a few easy scripts. The first small script is used to download and start SSH, the script can be found 
+- For the final steps in this process SSH needs to be installed, a deployer account needs to be created, and finally doing the actual Sysprep of the system. These steps can be completed with a few easy scripts. The first small script is used to download and start SSH. The first script is as follows:
+    ```powershell
+    Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+    Start-Service sshd
+    Set-Service -Name sshd -StartupType 'Automatic'
+    Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+    New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowershell\v1.0\powershell.exe" -PropertyType String -Force
+    ```
+   The next script that can be used is a script to create a deployer user. To do this the following script can be used:
+   ```powershell
+   Write-Host "Create a deployer user: Enter Password"
+   $pw = Read-Host -AsSecureString
+   New-LocalUser -Name deployer -Password $pw -AccountNeverExpires -PasswordNeverExpires:$true
+   Add-LocalGroupMember -Group Administrators -Member deployer
+   ```
+   The next script can be used to pull down unattend.xml and then start and complete the sysprep of the system:
+   ```powershell
+   wget https://raw.githubusercontent.com/gmcyber/480share/master/unattend.xml -Outfile C:\Unattend.xml
+   C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml
+   #Command below sets power to high performance
+   powercfg -setactive 8c5efda-e8bf-4a96-9a85-a6e23a8c635c
+   ```
+
 
 
 
