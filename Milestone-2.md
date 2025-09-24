@@ -1,5 +1,5 @@
 # Overview
-The objectives of this milestone are to 
+The objectives of this milestone are to set up a windows 10 VM that will be syspreped. The Windows 10 system will then have ADDS installed and promoted to a domain controller. The second objective of the milestone is to setup our vCenter environment. 
 
 ## Deliverables
 1. SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4.  With session showing the logged in user, their primary ad groups, and the A records for the primary zone
@@ -11,7 +11,6 @@ The objectives of this milestone are to
 
 3. 
 
-## Notes
 
 ## Lab Procedure
 
@@ -58,7 +57,24 @@ The objectives of this milestone are to
    powercfg -setactive 8c5efda-e8bf-4a96-9a85-a6e23a8c635c
    ```
 
+## Notes
 
+### Changing Windows Time Server
+The following commands are PowerShell commands that I used to change my windows system to be using "pool.ntp.org".
+   ```powershell
+   # Configure NTP server
+   w32tm /config /manualpeerlist:"pool.ntp.org" /syncfromflags:manual /reliable:yes /update
+
+   # Restart Windows Time service
+   net stop w32time
+   net start w32time
+
+   # Force immediate sync
+   w32tm /resync
+
+   # Verify configuration
+   w32tm /query /status
+   w32tm /query /peers
 
 
 # Screenshots
