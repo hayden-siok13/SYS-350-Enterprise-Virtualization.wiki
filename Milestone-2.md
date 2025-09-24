@@ -18,3 +18,4 @@ The objectives of this milestone are to
 
 <img width="468" height="296" alt="image" src="https://github.com/user-attachments/assets/eeed4fab-8690-4d3a-bc35-6e7617a2c135" />
 
+- The images above walk through the steps of creating the VM in the ESXi client host. There is one error in the screenshot directly above this one. The VM should start with being set up on the VM Network and not on the 350-Internal. After going through with the VM creation procedure, the next step is to do some basic setup on the system that way it is ready to be syspreped. 
