@@ -1,0 +1,3 @@
+# Overview
+The object of this lab is to add some complexity to our infrastructure before moving into nested virtualization and automation. Our goal is to build out additional VMs and do some virtual networking. This is being done to give our infrastructure depth for future labs. In this milestone we will create a MGMT and DMZ network in addition to the SYS350 LAN. A new ubuntu host will be added to MGMT and a web host into DMZ, as well as moving the already existing MGMT box into the MGMT network. The last thing we will do in this milestone is to add firewall rules to Pfsense in order to ensure traffic is flowing where needed and blocking where not needed. 
+
