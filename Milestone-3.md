@@ -16,3 +16,22 @@ On this page I selected "_Add standard virtual switch_". I did this twice adding
 - For the second step of the lab I had to create Port Groups that the newly created Virtual Switches would be connected to. This is done on the same networking page as the Virtual switches just under the "Port groups" tab. On this tab port groups can be added by selecting the "_Add port group_" option. 
 
 - For the third step of the lab I went to my pfSense virtual machine on my ESXi host. I selected to edit and on the Edit settings page. I selected the option "_Add network adapter_". I did this twice, adding both DMZ and MGMT as network adapters on pfSense. 
+
+### Setting IPs For New Networks
+- The next step in this lab is to set up the new subnet/addresses for the newly created networks. This will be done through the pfSense system. The first thing to do in pfSense is to assign the interfaces. This will ask for the WAN and LAN to be assigned again. Assign them to the same interface they were assigned to before, then assign the two new interfaces to option 1 and option 2. Keep track of which interface correlates to what network is being set up. In my case DMZ was option 1 with MGMT being set to option 2. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+- vmx2 is DMZ & vmx3 is MGMT
+- MGMT = .18.2 
+- DMZ = .19.2
