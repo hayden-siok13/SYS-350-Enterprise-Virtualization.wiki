@@ -1,3 +1,16 @@
 # Overview
-The object of this lab is to add some complexity to our infrastructure before moving into nested virtualization and automation. Our goal is to build out additional VMs and do some virtual networking. This is being done to give our infrastructure depth for future labs. In this milestone we will create a MGMT and DMZ network in addition to the SYS350 LAN. A new ubuntu host will be added to MGMT and a web host into DMZ, as well as moving the already existing MGMT box into the MGMT network. The last thing we will do in this milestone is to add firewall rules to Pfsense in order to ensure traffic is flowing where needed and blocking where not needed. 
+The object of this lab is to add some complexity to our infrastructure before moving into nested virtualization and automation. Our goal is to build out additional VMs and do some virtual networking. This is being done to give our infrastructure depth for future labs. In this milestone we will create a MGMT and DMZ network in addition to the SYS350 LAN. A new ubuntu host will be added to MGMT and a web host into DMZ, as well as moving the already existing MGMT box into the MGMT network. The last thing we will do in this milestone is to add firewall rules to pfSense in order to ensure traffic is flowing where needed and blocking where not needed. 
 
+## Deliverables
+1. Video Link Here: 
+
+
+## Lab Procedure
+
+### Adding New Virtual Networks
+For this step of the lab I will be adding two new virtual networks, DMZ and MGMT. I will be connecting the adapters for these networks to my pfSense firewall and will assign each one a subnet/network, and assigning IPs from that network to the pfSense interface. 
+- The first step I took was to add the new Virtual Switches on my VMware ESXI Host Client. This was done by going to the networking section of the ESXI Host. From there I navigated to the Virtual Switches tab, as shown here: 
+<img width="299" height="157" alt="image" src="https://github.com/user-attachments/assets/0352311a-ccfd-4879-9e45-ace9d90afeff" />
+On this page I selected "Add standard virtual switch". I did this twice adding a virtual switch for DMZ and MGMT. For both of these virtual switches I removed the uplink. 
+- For the second step of the lab I had to create Port Groups that the newly created Virtual Switches would be connected to. This is done on the same networking page as the Virtual switches just under the "Port groups" tab. 
+- For the third step of the lab I went to my pfSense virtual machine on my ESXi host. I selected to edit and on the Edit settings page. I selected the option "Add network adapter". I did this twice, adding both DMZ and MGMT as network adapters on pfSense. 
