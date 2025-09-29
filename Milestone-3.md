@@ -15,4 +15,4 @@ On this page I selected "_Add standard virtual switch_". I did this twice adding
 
 - For the second step of the lab I had to create Port Groups that the newly created Virtual Switches would be connected to. This is done on the same networking page as the Virtual switches just under the "Port groups" tab. On this tab port groups can be added by selecting the "_Add port group_" option. 
 
-- For the third step of the lab I went to my pfSense virtual machine on my ESXi host. I selected to edit and on the Edit settings page. I selected the option "Add network adapter". I did this twice, adding both DMZ and MGMT as network adapters on pfSense. 
+- For the third step of the lab I went to my pfSense virtual machine on my ESXi host. I selected to edit and on the Edit settings page. I selected the option "_Add network adapter_". I did this twice, adding both DMZ and MGMT as network adapters on pfSense. 
