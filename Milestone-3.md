@@ -21,5 +21,8 @@ On this page I selected "_Add standard virtual switch_". I did this twice adding
 - The next step in this lab is to set up the new subnet/addresses for the newly created networks. This will be done through the pfSense system. The first thing to do in pfSense is to assign the interfaces. This will ask for the WAN and LAN to be assigned again. Assign them to the same interface they were assigned to before, then assign the two new interfaces to option 1 and option 2. Keep track of which interface correlates to what network is being set up. In my case DMZ was option 1 with MGMT being set to option 2. 
 - After setting the interface, the next step was to assign IP address to the interface. This was done for both interfaces with each interface getting a unique IP. 
 
+### Side Note to Adding Networks
+All of the steps covered above such as assigning interfaces and giving those interfaces IP addresses can also all be done through the pfSense web-GUI. 
+
 ### New VM Creation
 After the two interfaces were set and configured on pfSense the next step is to create the two new VMs. Another  MGMT VM and a VM that will host a web server. Both of these VMs will be xubuntu VMs. They will use the previously downloaded xubuntu ISO from datastore 2 for their installation. After that installation was completed they each were configured with their respective IP addresses. MGMT being on the 10.0.18.0 network and Web01 being on 10.0.19.0. 
