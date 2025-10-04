@@ -22,4 +22,4 @@ On this page I selected "_Add standard virtual switch_". I did this twice adding
 - After setting the interface, the next step was to assign IP address to the interface. This was done for both interfaces with each interface getting a unique IP. 
 
 ### New VM Creation
-After the two interfaces were set and configured on pfSense the next step is to create the two new VMs. Another  MGMT VM and a VM that will host a web server. Both of these VMs will be xubuntu VMs. 
+After the two interfaces were set and configured on pfSense the next step is to create the two new VMs. Another  MGMT VM and a VM that will host a web server. Both of these VMs will be xubuntu VMs. They will use the previously 
