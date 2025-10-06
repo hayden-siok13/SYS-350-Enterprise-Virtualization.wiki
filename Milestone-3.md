@@ -40,7 +40,7 @@ For this milestone firewall rules need to be created to allow the MGMT and DMZ n
 - Destination: Any
 
 **DMZ LAN Rejection**
-- Action: Reject
+- Action: Block
 - Interface: DMZ
 - Address Family: IPv4
 - Protocol: Any
@@ -48,14 +48,16 @@ For this milestone firewall rules need to be created to allow the MGMT and DMZ n
 - Destination: LAN net
 
 **DMZ MGMT Rejection**
-- Action: Reject
+- Action: Block
 - Interface: DMZ
 - Address Family: IPv4
 - Protocol: Any
 - Source: DMZ net
 - Destination: MGMT net
 
- 
+ **Important Things to Note**
+
+When making these firewall rules on pfSense the order of the rules plays a very important role. Especially when creating rules to block or reject connections. Those rules must come before any rules that allow passage through the firewall. If a blanket pass rule is created to allow all connections with other rules blocking the desired connections. The block rules need to be above the pass rule on the pfSense GUI. If the pass rule is above the block rules it will not block any connections as pfSense works it way down the rule list when handling connections. 
 
 ### Side Note to Adding Networks
 All of the steps covered above such as assigning interfaces and giving those interfaces IP addresses can also all be done through the pfSense web-GUI. 
