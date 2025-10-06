@@ -24,7 +24,7 @@ On this page I selected "_Add standard virtual switch_". I did this twice adding
 ### Firewall Rules
 For this milestone firewall rules need to be created to allow the MGMT and DMZ networks to communicate with the internet through the WAN. Rules also need to be created so that DMZ cannot interact with MGMT and the LAN. The rules can be created using the following rule schemes:
 
-**MGMT WAN Access**
+**MGMT to WAN Access**
 - Action: Pass
 - Interface: MGMT
 - Address Family: IPv4
@@ -32,7 +32,7 @@ For this milestone firewall rules need to be created to allow the MGMT and DMZ n
 - Source: MGMT net
 - Destination: any
 
-**DMZ WAN Access**
+**DMZ to WAN Access**
 - Action: Pass
 - Interface: DMZ
 - Address Family: IPv4
@@ -40,7 +40,7 @@ For this milestone firewall rules need to be created to allow the MGMT and DMZ n
 - Source: DMZ net
 - Destination: Any
 
-**DMZ LAN Rejection**
+**DMZ to LAN Rejection**
 - Action: Block
 - Interface: DMZ
 - Address Family: IPv4
@@ -48,7 +48,7 @@ For this milestone firewall rules need to be created to allow the MGMT and DMZ n
 - Source: DMZ net
 - Destination: LAN net
 
-**DMZ MGMT Rejection**
+**DMZ to MGMT Rejection**
 - Action: Block
 - Interface: DMZ
 - Address Family: IPv4
