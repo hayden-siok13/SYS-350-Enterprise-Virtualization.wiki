@@ -40,7 +40,22 @@ For this milestone firewall rules need to be created to allow the MGMT and DMZ n
 - Destination: Any
 
 **DMZ LAN Rejection**
-- Action: 
+- Action: Reject
+- Interface: DMZ
+- Address Family: IPv4
+- Protocol: Any
+- Source: DMZ net
+- Destination: LAN net
+
+**DMZ MGMT Rejection**
+- Action: Reject
+- Interface: DMZ
+- Address Family: IPv4
+- Protocol: Any
+- Source: DMZ net
+- Destination: MGMT net
+
+ 
 
 ### Side Note to Adding Networks
 All of the steps covered above such as assigning interfaces and giving those interfaces IP addresses can also all be done through the pfSense web-GUI. 
