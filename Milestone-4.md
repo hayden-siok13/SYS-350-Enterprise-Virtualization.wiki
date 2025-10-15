@@ -13,3 +13,8 @@ The objectives of this milestone are to begin working with virtual templates in 
 
 ## Part One
 The first steps taken in part one were to create DNS A Records and PTR Records for nested1, nested2, and nested3. This was done using the domain controller through DNS management. The IP addresses given for each A Record are 10.0.17.20, 10.0.17.30, and 10.0.17.40 respectively. 
+
+
+
+## DHCP Setup
+For my environment I decided to try something new and configure DHCP on my pfSense firewall instead of on AD. This was done by going to the pfSense web-interface and going to 
