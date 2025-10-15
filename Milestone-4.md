@@ -7,6 +7,7 @@ The objectives of this milestone are to begin working with virtual templates in 
 <img width="849" height="305" alt="image" src="https://github.com/user-attachments/assets/19bae001-25c4-4b6c-8bf1-8e63405ff5b9" />
 
 2. Screenshot that shows 4 hypervisors (the nested ones are virtual)
+<img width="260" height="258" alt="image" src="https://github.com/user-attachments/assets/640e4640-ffb7-490d-b02e-7d9a11158925" />
 
 
 
