@@ -17,4 +17,12 @@ The first steps taken in part one were to create DNS A Records and PTR Records f
 
 
 ## DHCP Setup
-For my environment I decided to try something new and configure DHCP on my pfSense firewall instead of on AD. This was done by going to the pfSense web-interface and going to 
+For my environment I decided to try something new and configure DHCP on my pfSense firewall instead of on AD. This was done by going to the pfSense web-interface, from there selecting Services will bring up a drop down. In that drop down going to "DHCP Server" will allow for the enabling and configuration of the DHCP Server on the firewall.  Before enabling take note of the network selected on the upper left hand side of the screen. For this milestone I am setting the DHCP Server up on the LAN. After selecting the LAN network I could then enable and configure the server. The configurations that I set for the DHCP Server are as follows.
+Range: 10.0.17.50-10.0.17.240 (Intentionally left out some outside of range for static addresses)
+DNS Servers: 10.0.17.4
+Domain Name: siok.local
+Default Lease Time: 86400 seconds (24 hours)
+Maximum Lease Time: 172800 (48 hours)
+I set the default lease time to a day to reduce the amount of churn the DHCP server needs to do and because the network should be relatively stable. 
+
+
