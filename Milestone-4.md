@@ -9,14 +9,17 @@ The objectives of this milestone are to begin working with virtual templates in 
 2. Screenshot that shows 4 hypervisors (the nested ones are virtual)
 <img width="260" height="258" alt="image" src="https://github.com/user-attachments/assets/640e4640-ffb7-490d-b02e-7d9a11158925" />
 
+3. Screenshot of the successful deployment shown in the vCenter Task Console
+<img width="1045" height="626" alt="image" src="https://github.com/user-attachments/assets/90805286-8f16-4003-afd6-3225316c43f6" />
 
+4. 
 
 ## Part One
 The first steps taken in part one were to create DNS A Records and PTR Records for nested1, nested2, and nested3. This was done using the domain controller through DNS management. The IP addresses given for each A Record are 10.0.17.20, 10.0.17.30, and 10.0.17.40 respectively. 
 
 
 
-## DHCP Setup
+### DHCP Setup
 For my environment I decided to try something new and configure DHCP on my pfSense firewall instead of on AD. This was done by going to the pfSense web-interface, from there selecting Services will bring up a drop down. In that drop down going to "DHCP Server" will allow for the enabling and configuration of the DHCP Server on the firewall.  Before enabling take note of the network selected on the upper left hand side of the screen. For this milestone I am setting the DHCP Server up on the LAN. After selecting the LAN network I could then enable and configure the server. The configurations that I set for the DHCP Server are as follows.
 
 Range: 10.0.17.50-10.0.17.240 (Intentionally left out some outside of range for static addresses)
@@ -31,4 +34,5 @@ Maximum Lease Time: 172800 (48 hours)
 
 I set the default lease time to a day to reduce the amount of churn the DHCP server needs to do and because the network should be relatively stable. 
 
-
+## Part Two 
+The second part of this milestone were to create two different VM Templates. These templates were to be of two different Linux operation systems of our choosing. For these two operating systems I went with Ubuntu for the first one and Rocky for the second one. 
