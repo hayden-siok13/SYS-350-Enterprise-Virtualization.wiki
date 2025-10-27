@@ -46,4 +46,14 @@ Maximum Lease Time: 172800 (48 hours)
 
 I set the default lease time to a day to reduce the amount of churn the DHCP server needs to do and because the network should be relatively stable. 
 ### Part 2: Creating VMs for templating
-The second part of this milestone were to create two different VM Templates. These templates were to be of two different Linux operation systems of our choosing. For these two operating systems I went with Ubuntu for the first one and Rocky for the second one. To create these VMs I downloaded an ISO for each one and uploaded it to datastore2. 
+The second part of this milestone were to create two different VM Templates. These templates were to be of two different Linux operation systems of our choosing. For these two operating systems I went with Ubuntu for the first one and Rocky for the second one. To create these VMs I downloaded an ISO for each one and uploaded it to datastore2. Once the ISOs were on the datastore I went through the process of adding two new VMs. Giving them host names, selecting where they will be stored, allocating ram, setting the storage, selecting to thin provision, and adding the ISO to the CD/ROM. Once they were created I powered them on and went through the installation and set up of their respective operating systems. For each VM I set up a Deployer account with a password. On both VMs I installed VM-tools and perl. The commands used to install these on each machine were as follows:
+
+Ubuntu:
+- ```sudo apt install open-vm-tools```
+- ```sudo systemctl enable vmtoolsd```
+- ```sudo apt install perl```
+
+Linux: 
+- ```sudo dnf install open-vm-tools```
+- ```sudo systemctl enable vmtoolsd```
+- ```sudo dnf uodate 'perl*'```
