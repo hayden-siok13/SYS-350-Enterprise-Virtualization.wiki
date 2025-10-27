@@ -56,4 +56,9 @@ Ubuntu:
 Linux: 
 - ```sudo dnf install open-vm-tools```
 - ```sudo systemctl enable vmtoolsd```
-- ```sudo dnf uodate 'perl*'```
+- ```sudo dnf update 'perl*'```
+
+Once those were installed I restarted both VMs. After the VMs were restarted I then shut them down, and took a snapshot of each named based. 
+
+### Step 3: Conversion of VM to a Template
+In vCenter it is fairly easy to turn a VM into a template. Navigating to the VM in inventory, select the VM and right click on it. Doing so will bring up a selection of options. In this will be an option for "Template" under that is the "Convert to Template" option, select this to turn the VM into a template. After the templates were created a VM Customization Specification needed to be created for each. This is done to use when creating VMs using the templates. VM Customization Specifications can be found under the hamburger menu on the upper left hand side of vCenter. From there go to "Policies and Profiles" > "VM Customization Specifications". Once there the specifications can be made. A specification was added for each of the VMs turned into a template. Resulting in a Ubuntu Specification and a Rocky Specification. 
