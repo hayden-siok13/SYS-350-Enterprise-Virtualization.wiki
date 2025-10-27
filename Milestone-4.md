@@ -18,13 +18,16 @@ The objectives of this milestone are to begin working with virtual templates in 
 
 ## Part One: Nested Virtualization
 ### Step 1: DNS Entries on Domain Controller
-The first steps taken in part one were to create DNS A Records and PTR Records for nested1, nested2, and nested3. This was done using the domain controller through DNS management. The IP addresses given for each A Record are 10.0.17.20, 10.0.17.30, and 10.0.17.40 respectively. The next step was to make sure that the VMs pf, mgmt1, ad, and vCenter autostart in that exact order. This was done by doing the following steps:
+The first steps taken in part one were to create DNS A Records and PTR Records for nested1, nested2, and nested3. This was done using the domain controller through DNS management. The IP addresses given for each A Record are 10.0.17.20, 10.0.17.30, and 10.0.17.40 respectively. This can be done by going to DNS Manager on the domain controller. Once there going to the forward lookup zone for the domain. Right clicking on the domain and selecting to add a new host. Add a new host for each nested, and remember to check the box for creating the associated PTR record. After creating all three go to the Reverse lookup zone and refresh to make sure that the PTR records were also properly created.
+### Step 2: ESXi Auto-Start
+The next step was to make sure that the VMs pf, mgmt1, ad, and vCenter autostart in that exact order. This was done by doing the following steps:
 - Going to the ESXi web console
 - Going to "Actions" for each of the VMs and enabling autostart. **Make sure this is done in the order listed.**
 - Then to go to Host>Manage>System>Autostart
 - Once there go to "Edit Settings" in that menu select to enable autostart and save.
 - In the Virtual Machine list verify that the autostart order is correct.
-
+### Step 3: ESXi Virtual Appliances
+This step will cover installing ESXi as a Virtual Machine, which is a method called Nested Virtualization. This is being done only to demonstrate what managing multiple hypervisors would look like. In production, please use real hardware where possible. To do this step the ESXi appliance will be installed using a OVA template. There is a slight dilemma here as the OVF can only be deployed through vCenter's UI. This is a problem in this environment as vCenter is only accessible through the mgmt-01 VM. This means the OVA file will need to be uploaded to mgmt-01. As it is right now the OVA file is a local file on the workstation. However there is a simple work around for this issue. On the ESXi Host Client navigate to the datastore (in this environment datastore2) and upload the OVA file from the workstation to the data store. Once that is done go to the mgmt-01 VM, navigate to the data store in vCenter and download the OVA file from the datastore to mgmt-01. Now go to "Deploy from OVA" and choose the local file. 
 
 ### DHCP Setup
 For my environment I decided to try something new and configure DHCP on my pfSense firewall instead of on AD. This was done by going to the pfSense web-interface, from there selecting Services will bring up a drop down. In that drop down going to "DHCP Server" will allow for the enabling and configuration of the DHCP Server on the firewall.  Before enabling take note of the network selected on the upper left hand side of the screen. For this milestone I am setting the DHCP Server up on the LAN. After selecting the LAN network I could then enable and configure the server. The configurations that I set for the DHCP Server are as follows.
