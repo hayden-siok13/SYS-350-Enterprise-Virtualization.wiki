@@ -12,11 +12,18 @@ The objectives of this milestone are to begin working with virtual templates in 
 3. Screenshot of the successful deployment shown in the vCenter Task Console
 <img width="1045" height="626" alt="image" src="https://github.com/user-attachments/assets/90805286-8f16-4003-afd6-3225316c43f6" />
 
-4. 
+4. Screenshot of the cloning task as well as the vm powered on with an IP address matching the one that I gave it during creation
+<img width="911" height="529" alt="image" src="https://github.com/user-attachments/assets/90a5e29e-2177-464a-b324-19d0444bc6eb" />
 
-## Part One
-The first steps taken in part one were to create DNS A Records and PTR Records for nested1, nested2, and nested3. This was done using the domain controller through DNS management. The IP addresses given for each A Record are 10.0.17.20, 10.0.17.30, and 10.0.17.40 respectively. 
 
+## Part One: Nested Virtualization
+### Step 1: DNS Entries on Domain Controller
+The first steps taken in part one were to create DNS A Records and PTR Records for nested1, nested2, and nested3. This was done using the domain controller through DNS management. The IP addresses given for each A Record are 10.0.17.20, 10.0.17.30, and 10.0.17.40 respectively. The next step was to make sure that the VMs pf, mgmt1, ad, and vCenter autostart in that exact order. This was done by doing the following steps:
+- Going to the ESXi web console
+- Going to "Actions" for each of the VMs and enabling autostart. **Make sure this is done in the order listed.**
+- Then to go to Host>Manage>System>Autostart
+- Once there go to "Edit Settings" in that menu select to enable autostart and save.
+- In the Virtual Machine list verify that the autostart order is correct.
 
 
 ### DHCP Setup
