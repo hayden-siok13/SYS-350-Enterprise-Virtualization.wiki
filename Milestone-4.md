@@ -14,6 +14,7 @@ The objectives of this milestone are to begin working with virtual templates in 
 
 4. Screenshot of the cloning task as well as the vm powered on with an IP address matching the one that I gave it during creation
 <img width="911" height="529" alt="image" src="https://github.com/user-attachments/assets/90a5e29e-2177-464a-b324-19d0444bc6eb" />
+<img width="666" height="459" alt="image" src="https://github.com/user-attachments/assets/c20bae15-8c85-430f-87c5-d9e7a7f2e044" />
 
 
 ## Part One: Nested Virtualization
