@@ -1,0 +1,2 @@
+# Overview
+The goal of this milestone is to create some simple python scripts using the Pyvmomi library. The functions of the scripts will be to gather some basic information about our vCenter environment. 
