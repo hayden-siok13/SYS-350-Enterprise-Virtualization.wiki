@@ -1,0 +1,8 @@
+# Overview
+The goals of this milestone are to install and configure a simple enterprise network using Hyper-V. 
+
+# Deliverables
+1. Screenshot showing Server Manager's Local Server Configurations
+<img width="710" height="517" alt="image" src="https://github.com/user-attachments/assets/d97ad068-9e33-4d58-aa9e-43671cbbe800" />
+
+2. 
