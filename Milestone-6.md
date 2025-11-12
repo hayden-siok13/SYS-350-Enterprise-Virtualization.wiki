@@ -9,3 +9,11 @@ The goals of this milestone are to install and configure a simple enterprise net
 <img width="297" height="604" alt="image" src="https://github.com/user-attachments/assets/bbd2ad35-d3b2-43be-8e9b-fbc502b5e164" />
 
 3. 
+
+
+
+
+
+
+Notes:
+Pfsense firewall was giving issues with booting. It was booting to the shell for unknown reasons. The work around for this was to enter into the shell and then exit from the shell. After doing this pfsense would boot normally. 
