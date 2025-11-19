@@ -9,6 +9,7 @@ The goals of this milestone are to install and configure a simple enterprise net
 <img width="297" height="604" alt="image" src="https://github.com/user-attachments/assets/bbd2ad35-d3b2-43be-8e9b-fbc502b5e164" />
 
 3. A screenshot that shows your Windows 11 Host pinging google.com via the gateway.  Note the 10.0.5.x address of the Windows 11 host.
+<img width="620" height="492" alt="image" src="https://github.com/user-attachments/assets/a6d01a25-d74c-4613-922d-4e66e3559ae3" />
 
 
 4. Questions/Answers
