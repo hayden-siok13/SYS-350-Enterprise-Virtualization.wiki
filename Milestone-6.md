@@ -8,8 +8,20 @@ The goals of this milestone are to install and configure a simple enterprise net
 2. Screenshot illustrating that I have installed WAC and its extensions.
 <img width="297" height="604" alt="image" src="https://github.com/user-attachments/assets/bbd2ad35-d3b2-43be-8e9b-fbc502b5e164" />
 
-3. 
+3. A screenshot that shows your Windows 11 Host pinging google.com via the gateway.  Note the 10.0.5.x address of the Windows 11 host.
 
+
+4. Questions/Answers
+- How I imported and Configured my Windows 11 Host
+
+- How Hyper-V and Management Tools were installed?
+
+- How WAC was installed?
+
+- How my Hyper-V Networks were configured?
+
+- How my firewall of choice was created and configured?
+The firewall that I choose to use was pfSense. 
 
 
 
