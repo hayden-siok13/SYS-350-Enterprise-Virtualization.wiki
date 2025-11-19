@@ -15,5 +15,10 @@ The goals of this milestone are to install and configure a simple enterprise net
 
 
 
-Notes:
+# Notes:
+
+## pfSense Issue
 Pfsense firewall was giving issues with booting. It was booting to the shell for unknown reasons. The work around for this was to enter into the shell and then exit from the shell. After doing this pfsense would boot normally. 
+
+## Hyper-V VM Creation Issues
+The issue I had here was a self-inflicted issue because I was not paying attention to the VM creation options in Hyper-V. When trying to create my Windows 11 Hyper-V VM I kept trying to create the VM from an ISO. This kept causing failures and preventing my VM from being able to boot. When trying to trouble shoot I went back and looked closely at the download provided to us for the VM. This is when I realized that what was provided to us was not an ISO but a hard drive image. This meant that in the creation process I had to choose to boot from a hard drive and not a ISO. Making this change when trying to create the VM again fixed the issue, and I was able to create and boot the VM. 
