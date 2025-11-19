@@ -5,7 +5,7 @@ The goals of this milestone are to install and configure a simple enterprise net
 1. Screenshot showing Server Manager's Local Server Configurations
 <img width="710" height="517" alt="image" src="https://github.com/user-attachments/assets/d97ad068-9e33-4d58-aa9e-43671cbbe800" />
 
-2. 
+2. Screenshot illustrating that I have installed WAC and its extensions.
 <img width="297" height="604" alt="image" src="https://github.com/user-attachments/assets/bbd2ad35-d3b2-43be-8e9b-fbc502b5e164" />
 
 3. 
