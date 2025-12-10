@@ -21,7 +21,7 @@ The screenshot above shows the file location for the ubuntu.vhdx file and that t
 
 The screenshot above highlights the PowerShell command used to stop sonofubuntu, as well as a Get-VM command to show that sonofubuntu has successfully been turned off. The syntax of the command used to stop sonofubuntu is as follows:
 ```powershell
-Stop-VM -Name sonofubuntu
+Stop-VM -Name <vm-name>
 ```
 
 4. Take a checkpoint of sonofubuntu called snapshot1
@@ -32,7 +32,31 @@ Stop-VM -Name sonofubuntu
 
 The first screenshot above highlights the PowerShell command used to take a checkpoint of sonofubuntu. The second screenshot highlights the created snapshot in Hyper-V. The syntax of the checkpoint creation command is as follows:
 ```powershell
-Get-VM -Name sonofubuntu | Checkpoint-VM SnapshotName snapshot1
+Get-VM -Name <vm-name> | Checkpoint-VM SnapshotName <snapshot-name>
 ```
 
-5. 
+5. Start sonofubuntu
+<img width="681" height="158" alt="image" src="https://github.com/user-attachments/assets/f3109510-29ef-4604-9e75-78c970501791" />
+
+The screenshot above shows the command used to start sonofubuntu and a Get-VM command to show that the state of the VM has been changed to running, thus confirming that the start command worked properly. The syntax for the start command is as follows:
+```powershell
+Start-VM -Name <vm-name>
+```
+
+6. Switch sonofubuntu to another network
+<img width="679" height="280" alt="image" src="https://github.com/user-attachments/assets/bd917c67-37bc-4d32-9e11-7abb4660d71f" />
+
+The screenshot above highlights the command used to switch sonofubuntu to the LAN-Internal network from the Hyper-V-WAN network. The first red box shows the command used to achieve this, while the second box shows that sonofubuntu has successfully be switched. 
+
+Syntax for changing the network:
+```powershell
+Connect-VM-VMNetworkAdapter -VMName <vm-name> -SwitchName <switch-name>
+```
+
+Syntax for listing the VMs and their Switches
+```powershell
+Get-VMNetworkAdapter * | Select-Object VMName, SwitchName
+```
+
+7. 
+
