@@ -20,5 +20,7 @@ The screenshot above shows the file location for the ubuntu.vhdx file and that t
 <img width="688" height="157" alt="image" src="https://github.com/user-attachments/assets/35e1b6a3-12d0-4b86-b8fe-97f723c6222b" />
 The screenshot above highlights the PowerShell command used to stop sonofubuntu, as well as a Get-VM command to show that sonofubuntu has successfully been turned off. The syntax of the command used to stop sonofubuntu is as follows:
 ```powershell
+
 Stop-VM -Name sonofubuntu
+
 ```
