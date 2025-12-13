@@ -1,7 +1,7 @@
 # Linked Clones and Automation
 
 ## Objective
-The objective of this milestone is to 
+The objective of this milestone is make a linked clone in Hyper-V, and learning the process for making linked clones. The other objective of this lab is to create a script for automating the creation of linked clones in Hyper-V. 
 
 
 # Deliverables
