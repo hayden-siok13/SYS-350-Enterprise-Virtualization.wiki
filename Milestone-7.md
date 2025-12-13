@@ -58,5 +58,6 @@ Syntax for listing the VMs and their Switches
 Get-VMNetworkAdapter * | Select-Object VMName, SwitchName
 ```
 
-7. 
+7. Create Automation Script For Linked Clones
+For this deliverable I made a Windows 11 VM to create linked clones of. Before making clones of the VM I started it up and sysprepped it. This was done by opening a command prompt and going to the Sysprep directory, ``` cd C:\Windows\System32\Sysprep ```. Once in the Sysprep directory I sysprepped the system by using the command ``` sysprep /generalize /shutdown /oobe ```. Once the VM was done fully shutting down I made a checkpoint of it and went to the vhds file location to make it read-only. After I was done with all of that I ran my script that can be found here. 
 
